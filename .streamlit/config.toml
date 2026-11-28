@@ -6,8 +6,8 @@ entrypoint = "./functions/login-with-apprentice-id/index.ts"
 
 
 [server]
-port = 8502
-headless = false
+port = 8501
+headless = true
 
 [client]
 showSidebarNavigation = false
