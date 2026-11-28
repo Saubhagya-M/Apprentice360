@@ -75,7 +75,7 @@ def render_profile(supabase, user):
         try:
             department_result = (
                 supabase.table("departments")
-                .select("name")
+                .select("department_name")
                 .eq("id", department_id)
                 .maybe_single()
                 .execute()
