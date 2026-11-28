@@ -1,0 +1,13 @@
+
+[functions.login-with-apprentice-id]
+enabled = true
+verify_jwt = false
+entrypoint = "./functions/login-with-apprentice-id/index.ts"
+
+
+[server]
+port = 8502
+headless = false
+
+[client]
+showSidebarNavigation = false
