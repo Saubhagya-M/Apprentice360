@@ -296,8 +296,9 @@ def forgot_password_page():
                     "'Reset your password' link."
                 )
 
-            except Exception:
-                st.error("Unable to request password recovery.")
+                except Exception as exc:
+                    print("PASSWORD RECOVERY ERROR:", repr(exc))
+                    st.error("Unable to request password recovery.")
 
     if st.button("Back to Login"):
         st.session_state.show_forgot_password = False
