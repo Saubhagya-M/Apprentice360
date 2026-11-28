@@ -1,8 +1,0 @@
-streamlit
-supabase
-python-dotenv
-requests
-pandas
-plotly
-reportlab
-openpyxl
